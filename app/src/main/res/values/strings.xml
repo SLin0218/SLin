@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">SLin</string>
+    <string name="xposed_description">SLin</string>
+</resources>

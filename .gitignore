@@ -1,0 +1,46 @@
+# 内置的构建目录
+/build/
+/out/
+
+# Gradle 生成的文件
+.gradle/
+**/build/
+
+# 本地配置文件 (包含本地路径或密钥)
+local.properties
+**/local.properties
+
+# IDE 配置文件 (Android Studio / IntelliJ)
+.idea/
+.DS_Store
+*.iml
+*.iws
+*.ipr
+*.ids
+
+# keystore 签名文件 (建议本地保留，线上使用 CI/CD 管理环境变量)
+*.jks
+*.keystore
+
+# 编译产物
+*.apk
+*.aab
+*.ap_
+
+# 日志文件与截图
+*.log
+*.hprof
+*.pyc
+screenshot.png
+
+# lint 相关文件
+lint-results.xml
+
+# NDK/C++ 构建临时文件
+.cxx/
+**/local.properties
+.externalNativeBuild/
+
+# 自动生成的 Java 文件
+/app/build/
+/app/.externalNativeBuild/
