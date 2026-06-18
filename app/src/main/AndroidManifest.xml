@@ -7,6 +7,19 @@
         android:description="@string/xposed_description"
         android:label="@string/app_name"
         android:supportsRtl="true"
-        tools:ignore="AllowBackup,MissingApplicationIcon" />
+        android:icon="@drawable/icon"
+        tools:ignore="AllowBackup,MissingApplicationIcon">
+        <receiver
+            android:name=".HeartRate"
+            android:exported="false">
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_UPDATE" />
+            </intent-filter>
+
+            <meta-data
+                android:name="android.appwidget.provider"
+                android:resource="@xml/heart_rate_info" />
+        </receiver>
+    </application>
 
 </manifest>
